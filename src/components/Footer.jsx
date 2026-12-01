@@ -14,6 +14,8 @@ function Footer({ t }) {
           <div style={styles.links}>
             <Link to="/" style={styles.link}>{t.navHome}</Link>
             <Link to="/animals" style={styles.link}>{t.navAnimals}</Link>
+            <Link to="/shop" style={styles.link}>{t.navShop}</Link>
+            <Link to="/guide" style={styles.link}>{t.navGuide}</Link>
             <Link to="/about" style={styles.link}>{t.navAbout}</Link>
           </div>
         </div>
@@ -59,7 +61,7 @@ const styles = {
   },
   links: {
     display: 'flex',
-    gap: '20px',
+    gap: '18px',
     flexWrap: 'wrap',
   },
   link: {

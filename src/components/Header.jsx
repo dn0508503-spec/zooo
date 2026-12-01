@@ -3,10 +3,10 @@ import { NavLink } from 'react-router-dom';
 
 function Header({ lang, setLang, t, cartCount, openCart }) {
   const linkStyle = ({ isActive }) => ({
-    padding: '8px 16px',
+    padding: '8px 14px',
     borderRadius: '10px',
     fontWeight: '600',
-    fontSize: '15px',
+    fontSize: '14px',
     transition: 'all 0.25s ease',
     backgroundColor: isActive ? '#263329' : 'transparent',
     color: isActive ? '#e8b954' : '#d5dbd6',
@@ -24,6 +24,8 @@ function Header({ lang, setLang, t, cartCount, openCart }) {
         <nav style={styles.nav}>
           <NavLink to="/" style={linkStyle}>{t.navHome}</NavLink>
           <NavLink to="/animals" style={linkStyle}>{t.navAnimals}</NavLink>
+          <NavLink to="/shop" style={linkStyle}>{t.navShop}</NavLink>
+          <NavLink to="/guide" style={linkStyle}>{t.navGuide}</NavLink>
           <NavLink to="/about" style={linkStyle}>{t.navAbout}</NavLink>
         </nav>
 
@@ -90,7 +92,7 @@ const styles = {
   nav: {
     display: 'flex',
     alignItems: 'center',
-    gap: '8px',
+    gap: '6px',
     flexWrap: 'wrap',
   },
   controls: {

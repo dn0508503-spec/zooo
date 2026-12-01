@@ -4,6 +4,8 @@ import Header from './components/Header';
 import Footer from './components/Footer';
 import Home from './pages/Home';
 import Animals from './pages/Animals';
+import CareShop from './pages/CareShop';
+import PetGuide from './pages/PetGuide';
 import About from './pages/About';
 
 export const translations = {
@@ -11,6 +13,8 @@ export const translations = {
     brand: "ZOO WORLD",
     navHome: "Bosh sahifa",
     navAnimals: "Hayvonlar & Bog‘lar",
+    navShop: "Zootovarlar",
+    navGuide: "Tanlov & Gid",
     navAbout: "Biz haqimizda",
     heroBadge: "Ekzotik olam va yaqin hayvonot bog‘lari",
     heroTitle: "Do‘stona hayvonlar va eng yaqin hayvonot bog‘lari bir joyda",
@@ -52,6 +56,8 @@ export const translations = {
     brand: "ZOO WORLD",
     navHome: "Главная",
     navAnimals: "Животные и Зоопарки",
+    navShop: "Зоотовары",
+    navGuide: "Подбор и Гид",
     navAbout: "О нас",
     heroBadge: "Экзотический мир и ближайшие зоопарки",
     heroTitle: "Дружелюбные питомцы и ближайшие зоопарки в одном месте",
@@ -93,6 +99,8 @@ export const translations = {
     brand: "ZOO WORLD",
     navHome: "Home",
     navAnimals: "Animals & Zoos",
+    navShop: "Pet Shop",
+    navGuide: "Pet Match",
     navAbout: "About Us",
     heroBadge: "Exotic world & nearest zoos",
     heroTitle: "Friendly pets and nearest zoos all in one place",
@@ -450,6 +458,14 @@ function App() {
             <Route
               path="/animals"
               element={<Animals lang={lang} t={t} items={animalsAndZoosData} onAdd={addToCart} />}
+            />
+            <Route
+              path="/shop"
+              element={<CareShop lang={lang} t={t} onAdd={addToCart} />}
+            />
+            <Route
+              path="/guide"
+              element={<PetGuide lang={lang} />}
             />
             <Route
               path="/about"
