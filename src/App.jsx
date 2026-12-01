@@ -7,6 +7,7 @@ import Animals from './pages/Animals';
 import CareShop from './pages/CareShop';
 import PetGuide from './pages/PetGuide';
 import About from './pages/About';
+import './App.css';
 
 export const translations = {
   uz: {
